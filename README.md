@@ -48,75 +48,6 @@ ethos:       "Break systems responsibly to understand them; engineer them cleanl
 
 ---
 
-## `krishna@soc:~$ ./featured_projects`
-
-<table width="100%">
-  <tr>
-    <td width="50%" valign="top">
-      <strong>01 // <a href="https://github.com/KrishnaWalia/threatgate">ThreatGate</a></strong>
-      <sub><code>WAF // JAVA</code></sub>
-      <br/><br/>
-      Pure Java CLI Web Application Firewall aligned 1-for-1 with a React + Vite + Tailwind frontend and shared SQL schema.
-      <br/><br/>
-      <strong>Problem:</strong> Inspects HTTP traffic to detect and block SQL injection, XSS, path traversal, and brute-force attacks with persistent telemetry and zero external DB setup.
-      <br/>
-      <strong>Highlight:</strong> 22 rules-as-data regex signatures with 3-round evasion decoding, multithreaded producer-consumer pipeline (<code>RequestBuffer</code> monitor + daemon <code>ExpirySweeperWorker</code>), sliding-window strikes, salted SHA-256 RBAC, embedded H2 JDBC storage, and a 61-assertion suite.
-      <br/><br/>
-      <strong>Stack:</strong> <code>Java</code> <code>H2 JDBC</code> <code>Stream API</code> <code>Multithreading</code> <code>React</code> <code>Tailwind CSS</code>
-      <br/><br/>
-      <a href="https://github.com/KrishnaWalia/threatgate">[Inspect Repository -&gt;]</a>
-    </td>
-    <td width="50%" valign="top">
-      <strong>02 // <a href="https://github.com/KrishnaWalia/phishshield-x">PhishShield-X</a></strong>
-      <sub><code>BROWSER SEC // AI</code></sub>
-      <br/><br/>
-      AI-assisted browser security companion (GRAVITON 2026) combining a Chrome Manifest V3 extension, FastAPI engine, Next.js dashboard, and Scam Arena.
-      <br/><br/>
-      <strong>Problem:</strong> Evaluates suspicious URLs and social-engineering messages with clear evidence while training users against fake KYC, UPI reward, and job scams.
-      <br/>
-      <strong>Highlight:</strong> Single-authority 3-layer scoring (heuristic rules, scikit-learn TF-IDF + Logistic Regression, optional Pydantic-validated Groq explanations capped by category), SSRF-safe (never fetches submitted URLs), privacy-first extension, and Neon PostgreSQL persistence.
-      <br/><br/>
-      <strong>Stack:</strong> <code>Python</code> <code>FastAPI</code> <code>Next.js</code> <code>TypeScript</code> <code>scikit-learn</code> <code>PostgreSQL</code> <code>Chrome MV3</code>
-      <br/><br/>
-      <a href="https://github.com/KrishnaWalia/phishshield-x">[Inspect Repository -&gt;]</a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <strong>03 // <a href="https://github.com/KrishnaWalia/codepilot">CodePilot</a></strong>
-      <sub><code>CLI AGENT // SECURE</code></sub>
-      <br/><br/>
-      Autonomous terminal AI coding agent (<code>v0.1.0</code>) powered remotely via Hugging Face Inference Providers with layered safety controls.
-      <br/><br/>
-      <strong>Problem:</strong> Enables interactive codebase inspection, planning, editing, and testing from the terminal while guarding against secret leaks and unsafe shell execution.
-      <br/>
-      <strong>Highlight:</strong> Explicit <code>safe</code> / <code>developer</code> / <code>custom</code> permission modes, symlink-resolved workspace confinement, <code>.env</code>/key blocking, secret redaction, mandatory confirmation for dangerous commands, optional Docker sandbox, Git-ref <code>/undo</code>, and 128 passing pytest unit tests.
-      <br/><br/>
-      <strong>Stack:</strong> <code>Python</code> <code>Hugging Face API</code> <code>Docker</code> <code>Git</code> <code>pytest</code>
-      <br/><br/>
-      <a href="https://github.com/KrishnaWalia/codepilot">[Inspect Repository -&gt;]</a>
-    </td>
-    <td width="50%" valign="top">
-      <strong>04 // <a href="https://github.com/KrishnaWalia/KismatLab">KismatLab</a></strong>
-      <sub><code>FULL-STACK // PERN</code></sub>
-      <br/><br/>
-      Compatibility-first local matchmaking and date-planning platform built on the PERN stack and Neon Serverless PostgreSQL.
-      <br/><br/>
-      <strong>Problem:</strong> Replaces swipe fatigue with 15-vector lifestyle compatibility scoring, hyper-local distance filtering, intuition-gated chat unlocks, and midpoint planning.
-      <br/>
-      <strong>Highlight:</strong> PostgreSQL <code>cube</code> + <code>earthdistance</code> GiST 30–40 km geospatial filtering paired with mean-centered cosine similarity ranking, real-time Socket.io chat, <code>scrypt</code> auth hashing, Drizzle ORM, and embedded <code>pglite</code> zero-config fallback.
-      <br/><br/>
-      <strong>Stack:</strong> <code>React</code> <code>Node.js</code> <code>Express</code> <code>PostgreSQL</code> <code>Drizzle ORM</code> <code>Socket.io</code> <code>Tailwind CSS</code>
-      <br/><br/>
-      <a href="https://github.com/KrishnaWalia/KismatLab">[Inspect Repository -&gt;]</a> · <a href="https://kismatlab.vercel.app">[Live Demo -&gt;]</a>
-    </td>
-  </tr>
-</table>
-
-> **Research Prototype — [Project Argus](https://github.com/KrishnaWalia/project-argus):** Early-stage passive-OSINT dark web threat-actor correlation scaffold (SIH26151, Team Shadow Knights) defining a multi-service Docker Compose topology across Neo4j, PostgreSQL, OpenSearch, FastAPI, and Vite.
-
----
-
 ## `krishna@soc:~$ tail -f security.log`
 
 ```text
@@ -181,9 +112,8 @@ ethos:       "Break systems responsibly to understand them; engineer them cleanl
   <a href="https://github.com/KrishnaWalia">
     <img src="https://img.shields.io/badge/GITHUB-KrishnaWalia-39FF88?style=for-the-badge&logo=github&logoColor=39FF88&labelColor=050b08" alt="GitHub: KrishnaWalia" />
   </a>
-  <!-- TODO: Replace YOUR-LINKEDIN-HANDLE with your verified LinkedIn URL -->
-  <a href="https://www.linkedin.com/in/YOUR-LINKEDIN-HANDLE">
-    <img src="https://img.shields.io/badge/LINKEDIN-ADD%20HANDLE%20(PLACEHOLDER)-063d24?style=for-the-badge&logo=linkedin&logoColor=39FF88&labelColor=050b08" alt="LinkedIn Placeholder" />
+  <a href="https://www.linkedin.com/in/krishna-walia-21609b285/">
+    <img src="https://img.shields.io/badge/LINKEDIN-Krishna%20Walia-063d24?style=for-the-badge&logo=linkedin&logoColor=39FF88&labelColor=050b08" alt="LinkedIn: Krishna Walia" />
   </a>
   <!-- TODO: Add verified contact email or TryHackMe badge here once confirmed -->
 </p>
